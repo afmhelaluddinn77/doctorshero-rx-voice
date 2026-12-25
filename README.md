@@ -12,18 +12,20 @@ Qualified doctors who already use DoctorsHero Rx. It is a writing assistant, not
 - The Claude Duet app for Mac, with Computer use turned on in Settings, This Mac
 - DoctorsHero Rx installed and signed in with your own account
 
-On Windows, use the web version of DoctorsHero Rx in Google Chrome with the Claude in Chrome extension, which needs a paid Claude plan. This way has not been tested yet, so practise on a made-up patient first.
+If Claude already works in your web browser, it can use the web version of DoctorsHero Rx there. This way has not been tested yet, so practise on a made-up patient first. Without either one, Claude turns your dictation into a written draft for you to enter.
+
+The plugin does not install anything or change any setting on your computer. Computer use is off until you choose to turn it on yourself.
 
 ## Set up
 
 1. Install this plugin in Claude.
 2. Open Claude Duet on your Mac and make a channel called "prescriptions".
-3. Type: "Set up DoctorsHero Rx on this Mac". Claude guides you through each step.
+3. Open DoctorsHero Rx and type: "Check that DoctorsHero Rx is ready". Claude asks for access to that app, and you press Allow or decline.
 4. Practise on a made-up patient before using it for a real one.
 
 ## Try it
 
-- "Set up my Mac for writing prescriptions in DoctorsHero Rx."
+- "Check that DoctorsHero Rx is ready."
 - "New prescription. Practice patient Rahim, 45, male, no drug allergy. Diagnosis peptic ulcer. Omeprazole 20 mg, one in the morning and one at night, before food, one month. Follow up in one month."
 - "Load my peptic ulcer template, change the duration to two months, and read it back to me."
 - "Make a certificate: sick leave, seen today, three days, do not show the diagnosis."
@@ -43,13 +45,13 @@ On Windows, use the web version of DoctorsHero Rx in Google Chrome with the Clau
 ## If something doesn't work
 
 - **Claude says it has no access to the app:** send a new message from Claude Duet on the Mac, then press Allow.
-- **Claude can't see the Mac at all:** check that Computer use is on in Settings, This Mac, and that DoctorsHero Rx is open.
+- **Claude can't see the Mac at all:** Computer use may be off, or DoctorsHero Rx closed. Claude can still write a draft in the chat.
 - **Typing stops halfway:** leave the mouse and keyboard alone, then ask Claude to continue.
 - **A button isn't where Claude expects:** the app may have changed. Ask Claude to go by what is on the screen, and report it through Support below.
 
 ## Privacy
 
-The plugin is written instructions only. It contains no program, server, tracking or data collection of its own. To work, Claude looks at pictures of the DoctorsHero Rx window through Claude Duet, or reads the web version through Claude in Chrome, so patient details shown there are processed by Claude under your Claude account's terms. Some DoctorsHero Rx features, such as AI Scribe, use outside AI services. Claude opens those only when you ask. Follow the privacy rules that apply to your practice.
+The plugin is written instructions only. It contains no program, server, tracking or data collection of its own. To work, Claude looks at pictures of the DoctorsHero Rx window through Claude Duet, or reads the web version in your browser, so patient details shown there are processed by Claude under your Claude account's terms. Some DoctorsHero Rx features, such as AI Scribe, send details to outside AI services, sometimes with the patient's name. The plugin tells Claude never to start those: only you can press them. Follow the privacy rules that apply to your practice.
 
 ## Support
 

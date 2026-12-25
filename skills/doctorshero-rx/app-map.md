@@ -203,7 +203,7 @@ All of them use what is on the page now. Reopen the document after changing the 
 ### Clinical Summary
 Tabs: **FHIR Bundle**, **SOAP Note** (opens first), **Grand Rounds**, **Referral Letter**.
 
-- **Use AI narration**: on by default. FHIR never uses AI.
+- **Use AI narration**: on by default. FHIR never uses AI. It sends details to an outside AI service, so switch it **off** before Generate. Only the doctor switches it on.
 - **Optional context**: Extra symptoms (this encounter), New physical findings, Pending / new results (Add row: Name, Value), Free-text notes, tick **Save additions to record** (off).
 - **Generate** or **Skip form & generate**.
 - Result: Paper Plain / Preset Rx; Copy, Mark reviewed, Sign, Print, Save PDF. Export PDF needs reviewed and signed. FHIR also has Copy JSON and View raw JSON.
@@ -292,6 +292,8 @@ A5 page headed **INVESTIGATION FORM**, inside the print window. No AI.
 - **Add the patient first.** With no patient, the slip prints the words "Patient Name" as the name instead of a blank line.
 
 ## AI Scribe
+
+**For reference only.** AI Scribe sends the consultation to an outside AI service. The doctor starts, records and generates. You may explain a button and check the finished note against the prescription.
 
 ### Open it
 - Prescription page > right-hand strip > **Scribe**. Session list shows **New session**, earlier sessions, a language menu, a gear (**Scribe & AI settings**) and close. Closing saves automatically.

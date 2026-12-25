@@ -42,7 +42,7 @@ Prepared 25 December 2026 for a doctor's assistant in Bangladesh. **You draft. T
 
 **Write it so it can be used:** short sentences, about primary school level. Bangla by default, with medicine names also in English as on the strip. One language for the whole page. Say "1 in the morning, 1 at night, after food, 7 days", not 1+0+1.
 
-**In the app:** Documents & diet > Patient handout. It fills itself in. The text can't be edited there: change the prescription and open it again. **Its four warning signs are the same for every patient**, so add the right ones to Advice on the prescription first. AI Analyze sends details to an outside AI and puts its lines straight on the page: ask first, then read them.
+**In the app:** Documents & diet > Patient handout. It fills itself in. The text can't be edited there: change the prescription and open it again. **Its four warning signs are the same for every patient**, so add the right ones to Advice on the prescription first. AI Analyze sends details to an outside AI and puts its lines straight on the page. Only the doctor presses it. Then read the lines with them.
 
 **Check:** advice that contradicts the plan, such as "eat every 3 to 4 hours" beside fasting. A missing danger sign. A medicine without its strength.
 
@@ -85,7 +85,7 @@ Sources: NHS and NHS Wales 2025 to 2026, US NHLBI 2024, WHO dengue 2025, Asthma 
 - **Sex.** A blank sex prints as "he".
 - **Bengali.** In BN the main sentence is in English for all 12 types. Edit it by hand, or use EN.
 - **Fitness, Driving, Sports and Visa** say the patient was examined and found fit. The doctor must confirm that it's true.
-- **AI polish** sends the whole certificate, with the name, to an outside AI. Leave it off unless the doctor asks.
+- **AI polish** sends the whole certificate, with the name, to an outside AI. Leave it off. Only the doctor switches it on.
 
 **Bangladesh points** (a working reading of the Bangla law text: confirm before quoting)
 - **Sick leave:** 14 days a year on full pay, with no carry-over. The certificate should come from the employer's own doctor. Another registered doctor counts if that one isn't available (Labour Act 2006, section 116).
@@ -115,7 +115,7 @@ Put the question and the urgency in the first line. Then the story, findings, re
 
 - Bangladesh has a Personal Data Protection Act (Act 63 of 2026). Health details are "sensitive". Treating a patient doesn't need separate consent, but storing and sharing the details safely still applies. The rules on sending details to AI services abroad were not found, so this is unclear.
 - Tell patients that an AI helps draft documents, and note that they agreed [W].
-- **AI Scribe, certificate AI polish and the diet planner's AI Suggest send the patient's name out.** Ask before using them.
+- **AI Scribe, certificate AI polish and the diet planner's AI Suggest send the patient's name out.** You never start them: only the doctor does.
 - Before sharing a document, confirm the number, and send it to the patient, not a group. Sharing is the doctor's step.
 - Keep patient details out of memory and notes.
 - How long a private chamber must keep records isn't clear in the texts read. Ask BMDC or a lawyer.

@@ -94,5 +94,5 @@ From the top: Rx page 119, Patient List 165, Appointment 211, Research Lab 257, 
 ### Right buttons (x about 1684)
 These open over the page and keep it. From the top: Clinical Tools & Calculators 119, AI Scribe 165, PaperLab AI 211, Clinical Summary 257, Patient Handout 303, investigation slip 349, Medical Certificate 393, Medical Diet Planner 440, Interaction Matrix 486.
 
-Escape doesn't close these pages. Use the X, usually at the top right. For the Interaction Matrix it is at the top left. AI Scribe, PaperLab AI, Clinical Summary and the AI buttons in the handout, certificate and diet pages send information to an outside AI service, so use them only when the doctor asks.
+Escape doesn't close these pages. Use the X, usually at the top right. For the Interaction Matrix it is at the top left. AI Scribe, PaperLab AI, Clinical Summary and the AI buttons in the handout, certificate and diet pages send information to an outside AI service, so you never press them: the doctor does, if they want one.
 

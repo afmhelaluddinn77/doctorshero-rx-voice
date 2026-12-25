@@ -2,6 +2,8 @@
 
 How to read this: **Bold** = exact on-screen words. *Default* = what a new install shows. ⚠️ = risky or hard to undo: ask the doctor first. "(not confirmed)" = worked out, not seen on screen.
 
+**For reference.** Change a setting only when the doctor names it. AI settings, keys, cloud transcription and downloads are the doctor's to change, never yours.
+
 ## Ways in
 | Where | What opens |
 |---|---|
