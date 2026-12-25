@@ -1,5 +1,5 @@
 ---
-name: "doctorshero-rx-voice-prescriptions"
+name: "doctorshero-rx"
 description: "Write prescriptions fast in the DoctorsHero Rx Mac app from a doctor's voice or typed words, or set up the prescriptions channel and Mac settings. Also when heard as Dr. Zero."
 ---
 

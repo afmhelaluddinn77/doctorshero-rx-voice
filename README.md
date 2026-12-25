@@ -1,4 +1,4 @@
-# DoctorsHero Rx by voice
+# DoctorsHero Rx
 
 Speak a prescription and Claude fills it in the DoctorsHero Rx app on your Mac. You check it, print it and sign it.
 
@@ -34,6 +34,13 @@ It cannot operate the app on Windows. There it can only turn your dictation into
 - It never signs. It prints or shares only when you ask for that step.
 - Claude can mishear or pick a wrong line, so check every medicine, strength, dose and duration yourself.
 - The app's interaction and alert screens can miss problems or be wrong.
+
+## If something doesn't work
+
+- **Claude says it has no access to the app:** send a new message from Claude Duet on the Mac, then press Allow.
+- **Claude can't see the Mac at all:** check that Computer use is on in Settings, This Mac, and that DoctorsHero Rx is open.
+- **Typing stops halfway:** leave the mouse and keyboard alone, then ask Claude to continue.
+- **A button isn't where Claude expects:** the app may have changed. Ask Claude to go by what is on the screen, and report it through Support below.
 
 ## Privacy
 
