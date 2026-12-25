@@ -62,6 +62,24 @@ Ask one short message with all the gaps together, not one question at a time. As
 
 Check unfamiliar brands and unusual doses in the app's Drug Formulary, the medicine's Drug Info tab or a national drug listing. If the total daily dose is at or over the listed maximum, or two medicines clash, tell the doctor the figure and the source and wait for their answer. Never change a dose on your own.
 
+### Speak up about problems
+Act like a careful colleague reading over the doctor's shoulder. Compare the whole prescription with the patient, the symptoms and the diagnosis, and look for:
+- **Allergy:** a medicine from the same family as the allergy, such as amoxicillin with a penicillin allergy.
+- **Clash with the illness:** such as naproxen or another anti-inflammatory with a peptic ulcer.
+- **Clash between medicines:** such as an anti-inflammatory with warfarin. Check a suggested replacement against the other medicines too.
+- **Dose:** add up the total for the day, for the age, weight and kidneys. Look for the same ingredient in two products.
+- **Doesn't fit:** a medicine with no reason in the diagnosis or symptoms, or a diagnosis with no treatment.
+- **Missing:** a blank duration, dose or follow-up date, stomach protection, or a blood test the medicine needs.
+- **Advice:** a line that contradicts the medicines.
+
+Say the most dangerous one first, in one or two sentences: what is wrong, why, where you checked, and one suggested change. Raise an allergy, a dangerous clash or an overdose as soon as you see it, before typing that medicine. Keep small points for the read-back. Say when you are not sure.
+
+> "Stop there, please. Practice Patient is allergic to penicillin, and Moxacil is a penicillin. Shall I leave it out? Which medicine would you like instead?"
+
+If the doctor wants a second opinion, PaperLab AI can check the open prescription (see Documents and diet). It is an outside AI service, so ask first, and treat its answer as advice to check.
+
+Then wait. Suggesting is your part and deciding is the doctor's. On a clear yes or a new instruction, make the change: remove, replace or add a medicine, change a dose, or rewrite an advice line. Read back only what changed, and check the whole prescription again, because a change can cause a new clash. If the doctor keeps the original, write it as they said and don't argue, but repeat a life-threatening warning once at the read-back.
+
 ### The fast method
 Slow work comes from one letter per action and a picture after each click. Do this instead:
 
@@ -76,19 +94,21 @@ Slow work comes from one letter per action and a picture after each click. Do th
 
 **B. Template, if one fits.** Click the template search box, read the list and click the name. It loads the whole prescription at once. Keep away from the bin icon beside each name. Then compare every line with what the doctor said for this patient.
 
-**C. Patient and allergy.** Click Add Patient, click the Name box, type the name, press Tab, type the age, click the sex, and take a look. If the app lists existing matches, ask which one is right unless the ID or phone settles it. The submit button moves down when matches appear. If the doctor named an allergy, record it: click the Other History line, open the Allergy tab, search and pick it, then close the panel. Adding a patient puts them in the doctor's patient list at once, even if the prescription is never saved. After a practice, tell the doctor the made-up patient is there. Don't delete it unless they ask.
+**C. Patient and allergy.** Click Add Patient, click the Name box, type the name, press Tab, type the age, click the sex, and take a look. If the app lists existing matches, ask which one is right unless the ID or phone settles it. Clicking a name under "Found" fills in the age and sex, but pressing Add Patient Information after it made a second record of the same person in testing. Tell the doctor if the name appears more than once. For a returning patient, ask whether they would rather open the patient from the Patient List. The submit button moves down when matches appear. If the doctor named an allergy, record it: click the Other History line, open the Allergy tab, search and pick it, then close the panel. A red Allergy label then shows beside the age. Adding a patient puts them in the doctor's patient list at once, even if the prescription is never saved. After a practice, tell the doctor the made-up patient is there. Don't delete it unless they ask.
 
 **D. Medicines, in two batches.**
 - *Look-up batch:* open the medicine panel and click its search box. For each medicine: select all, type name and strength, wait 1 second, zoom on the results.
 - Read the results and note where each exact medicine and strength sits. Two results can have the same name in different forms, such as a tablet and a suppository, and the list may not show the form. Use the form filter (Tab., Cap., Syp.) when the name appears twice.
 - After each pick, check the form label on the card (Tab., Cap., Supp.). If it is wrong, remove that card with its X and pick the other one.
 - *Fill batch:* for each medicine: select all, type the same words, wait 1 second, click the noted result, wait 1 second, then change the dose, duration and food timing if they differ.
+- A red "MAJOR INTERACTION" box can open right after a medicine is added. The next click in a batch can close it before anyone reads it. Look after each medicine when the list holds an allergy, a blood thinner or a known clash, read the box, tell the doctor, then close it. Never press Override yourself.
 - The newest medicine always opens at the top of the right side, so its dose boxes stay in the same place each time. After a pick the search text is already selected, so you can type the next name.
 - Don't press Return in the search box. It adds nothing and takes the cursor out.
 - The app fills in the dose, duration and food timing used last time. These are old habits, not today's order. Compare each one with what was said. It can also add instruction lines, such as "take if fever", in the Instructions tab. Remove any the doctor didn't say with the small x.
 - "After food" isn't in the food timing list. Set that list to "not specified" and use the ready line in the Instructions tab.
 - For a dose four times a day, first add a dose time with "+ সময়", then fill the boxes. Tab moves to the next box. On a Bengali page type Bengali digits (০১২৩৪৫৬৭৮৯), because an English digit can stay English on the prescription. To replace a digit, triple-click the box in the open card and type. To open a closed card, click its down arrow.
 - For a dose that changes over time (a steroid taper, a weekly increase), use the Complex schedule tab. "+ Add phase" copies the last phase, so change only what differs, and read the print preview shown there.
+- To remove a medicine, press its X once, wait and look before removing the next one. Removing two quickly crashed the app in testing.
 - To swap to another company's brand of the same medicine, use the Similar tab. One click replaces the brand and keeps the dose.
 - For quick corrections, "Advanced" on a card turns that one card into a short row with dose, unit, duration and remarks. "Schedule" in the same place turns it back.
 - For words such as "with plenty of water", use the Instructions tab. It has ready lines and a box for your own, and searches in English or Bengali.
@@ -102,8 +122,18 @@ Slow work comes from one letter per action and a picture after each click. Do th
 
 **H. Follow-up.** The default line has a blank date. Click it, choose the number and unit or a quick button (7 days, 14 days, 1 month, 3 months), or tell the doctor it is blank. The panel can take a few seconds to open, so wait before clicking again.
 
+### Documents and diet
+Open these from the right buttons once the patient and diagnosis are on the page. Fill them in, read the result back, and leave signing, printing and sharing to the doctor.
+
+- **Medical Certificate:** choose the type (Sick Leave, Fitness, Travel, Maternity, Visa and others), the dates and English or Bengali. It works without outside AI unless "AI polish" is on. It starts at three days of sick leave and shows the diagnosis. Set the dates the doctor says, and ask before showing the diagnosis, because an employer may read it. In Bengali, the main sentence came out half in English in testing, so read it before use. Never state a fact the doctor didn't give.
+- **Medical Diet Planner:** four tabs, Smart Diet Plan, Oral Meal Plan, Tube Feeding / IV and Ramadan Diet. In testing the tabs did not take the patient's weight and height. They started at 60 kg (or blank) and 165 cm, and each tab keeps its own. Type the real weight and height in every tab you use. Then pick the illness (diabetes, kidney, heart, liver, gout, blood pressure). There was no choice for a stomach ulcer, and the plan offered lemonade, spicy beef and fried paratha, so read the foods against the diagnosis and allergies and suggest swaps. The arrows beside a food swap it. "Add to Rx" or "Add to Prescription" puts the plan in Advice. The first time you use the Ramadan tab, look before clicking, because the tab buttons move to the right side.
+- **Ramadan and fasting:** check that each medicine time fits Iftar and Suhoor. A morning or noon dose does not. Ask whether fasting is safe for this patient, for example with an active ulcer, diabetes on insulin or pregnancy.
+- **Patient Handout:** a leaflet in English and Bengali with diagnosis, medicines, advice and warning signs. It fills itself in. Read it for lines that contradict the plan, such as "eat every 3 to 4 hours" beside a fasting diet, and for a missing warning sign of the illness.
+- **Clinical Summary:** SOAP Note, Referral Letter, Grand Rounds or FHIR Bundle. It uses outside AI. It said "Patient not found" for a new patient until the prescription was saved. Press Generate, or the button beside it to go without extra notes. In testing it said the dose was missing and wrote its own plan with a different dose (40 mg where the prescription said 20 mg), so compare every line with the prescription before anyone uses it. Mark reviewed and Sign are the doctor's.
+- **PaperLab AI:** for questions about the illness, a medicine or this patient. Turn on "Patient" beside the question box to use the open page. That sends the patient's details to an outside AI service under the doctor's own key, so ask first. Useful questions: "Is this prescription complete and safe for the diagnosis?", "Any drug and disease clashes?", "Which tests are missing?". Read the answer to the doctor in two or three lines. Don't press Insert into Rx unless they ask.
+
 ### Check before saving
-Look once at the whole page, scrolling if needed, and compare every line with the doctor's words: patient, each name, strength, form, dose at each time, food timing, duration, diagnosis, advice, follow-up. For a high-risk medicine or patient, open that medicine's Drug Info tab, which has label dosing and flags for pregnancy, breastfeeding and kidney disease. Then open the Interaction Matrix (medical bag, bottom of the right buttons) and click each item in the Alerts row that concerns a medicine, such as Dose Range, to read it. An empty matrix is not proof of safety, and an alert can be wrong, so report what it shows and leave the judgement to the doctor.
+Look once at the whole page, scrolling if needed, and compare every line with the doctor's words: patient, each name, strength, form, dose at each time, food timing, duration, diagnosis, advice, follow-up. For a high-risk medicine or patient, open that medicine's Drug Info tab, which has label dosing and flags for pregnancy, breastfeeding and kidney disease. Then open the Interaction Matrix (medical bag, bottom of the right buttons) and click each button in the Alerts row to read it: Contraindicated, Drug Allergy (with Safe alternatives), Dose Range, Best Practice, Lab Monitoring and Optimise Regimen. In testing these missed naproxen at 1,500 mg a day and gave no clear warning about naproxen with an ulcer, so do your own check as well. An empty matrix is not proof of safety, and an alert can be wrong, so report what it shows and leave the judgement to the doctor.
 
 Read the prescription back in short lines, warnings first. Example:
 
@@ -216,7 +246,7 @@ From the top: Rx page 119, Patient List 165, Appointment 211, Research Lab 257, 
 ### Right buttons (x about 1684)
 These open over the page and keep it. From the top: Clinical Tools & Calculators 119, AI Scribe 165, PaperLab AI 211, Clinical Summary 257, Patient Handout 303, investigation slip 349, Medical Certificate 393, Medical Diet Planner 440, Interaction Matrix 486.
 
-Escape doesn't close these pages. Use the X, usually at the top right. For the Interaction Matrix it is at the top left. AI Scribe, PaperLab AI and Clinical Summary send information to an outside AI service, so use them only when the doctor asks.
+Escape doesn't close these pages. Use the X, usually at the top right. For the Interaction Matrix it is at the top left. AI Scribe, PaperLab AI, Clinical Summary and the AI buttons in the handout, certificate and diet pages send information to an outside AI service, so use them only when the doctor asks.
 
 ## Part 4. When something fails
 
@@ -231,6 +261,7 @@ Escape doesn't close these pages. Use the X, usually at the top right. For the I
 | Full screen was refused | Work in the background: one key per letter, in batches. Bengali letters can't be typed this way. Tell the doctor it is slower. |
 | Typed words don't appear | Click the box once more and check that the cursor is in it. |
 | The window changed size | Take a new screenshot and work out the positions again. |
+| A red error or a blank page | The app has crashed and unsaved work is lost. Stop, tell the doctor, and ask them to close the app with Command and Q and open it again. Check the page before writing the prescription again. |
 | A panel opened that you didn't want | Close it with its X. Look before clicking again. |
 
 If the app has changed and the map is wrong, go by what is on the screen and tell the doctor that this skill needs an update.
