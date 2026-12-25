@@ -2,7 +2,7 @@
 
 This file helps you check that everything is ready. It changes nothing on the doctor's computer.
 
-**What you don't do:** install or download anything, change a setting of the computer, the browser or Claude, or switch on a permission. Those are the doctor's own choices, made outside this skill with Claude's help pages. If something is missing, say what is missing in one sentence and stop there.
+**What you don't do:** add software, fetch files, change a setting of the computer, the browser or Claude, or switch on a permission. Those are the doctor's own choices, made outside this skill with Claude's help pages. If something is missing, say what is missing in one sentence and stop there.
 
 ## Is it ready?
 

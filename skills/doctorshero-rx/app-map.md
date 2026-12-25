@@ -346,7 +346,7 @@ Because spoken weight and height become text, check them in the boxes before usi
 - Auto-insert confidence 50–100% (75%); Show English translation; Audio retention Keep forever (default) / 7 / 30 / 90 days; Delete audio after insert (off); Silence threshold 50–500 (150); Skip first seconds 0–30 (off); Show confidence borders; Show raw JSON.
 - Chunk duration 2–15 min is shown but has no effect; parts are always 8 minutes.
 - Speech route: Auto, Local STT, Cloud, BYOK. Separate routes for transcription, structuring and medicine suggestion.
-- **Manage offline STT models** (download once): MediBeng STT (Whisper Tiny, Bengali + English, 110 MB, "Recommended for scribe"); Bengali Zipformer STT (Bengali, about 90 MB, described as best for Bengali); Whisper Base STT (198 MB, for noisy recordings).
+- **Manage offline STT models** (each is fetched once, by the doctor): MediBeng STT (Whisper Tiny, Bengali + English, 110 MB, "Recommended for scribe"); Bengali Zipformer STT (Bengali, about 90 MB, described as best for Bengali); Whisper Base STT (198 MB, for noisy recordings).
 - Cloud transcription uses Google Gemini, through DoctorsHero's cloud or the doctor's own key.
 - The note can be made by DoctorsHero's cloud or by the doctor's own key. Listed companies: Anthropic, OpenAI, Google, Azure OpenAI, OpenRouter, Nous Research, OpenCode Zen, DeepSeek, Groq, Together AI, MiniMax, Ollama Cloud, Kimi (Moonshot), xAI, Mistral AI, SiliconFlow, Fireworks AI, Hugging Face, Cohere, Replicate, AWS Bedrock.
 
@@ -449,7 +449,7 @@ No shortcut exists for: Save alone, New Prescription, Follow-up, undo of a secti
 
 ## Web version (for Windows)
 
-**Not yet tested with Claude.** Address, as the owner of the app gave it: rx.doctorshero.com. It is a separate version of the app made for the browser. It is an ordinary web page, so Claude in Chrome should be able to read its words and boxes directly and not only from pictures (not confirmed).
+**Not yet tested with Claude.** The doctor opens it and signs in. It is a separate version of the app made for the browser. It is an ordinary web page, so Claude in Chrome should be able to read its words and boxes directly and not only from pictures (not confirmed).
 
 **Same idea, some other names:**
 

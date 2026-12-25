@@ -10,18 +10,17 @@ Qualified doctors who already use DoctorsHero Rx. It is a writing assistant, not
 
 - A Mac with Apple silicon and macOS 26.5 or later
 - The Claude Duet app for Mac, with Computer use turned on in Settings, This Mac
-- DoctorsHero Rx installed and signed in with your own account
+- DoctorsHero Rx on that Mac, signed in with your own account
 
 If Claude already works in your web browser, it can use the web version of DoctorsHero Rx there. This way has not been tested yet, so practise on a made-up patient first. Without either one, Claude turns your dictation into a written draft for you to enter.
 
-The plugin does not install anything or change any setting on your computer. Computer use is off until you choose to turn it on yourself.
+The plugin adds no software and changes no setting on your computer. Computer use is off until you choose to turn it on yourself.
 
-## Set up
+## First use
 
-1. Install this plugin in Claude.
-2. Open Claude Duet on your Mac and make a channel called "prescriptions".
-3. Open DoctorsHero Rx and type: "Check that DoctorsHero Rx is ready". Claude asks for access to that app, and you press Allow or decline.
-4. Practise on a made-up patient before using it for a real one.
+1. Open Claude Duet on your Mac and make a channel called "prescriptions".
+2. Open DoctorsHero Rx and type: "Check that DoctorsHero Rx is ready". Claude asks for access to that app, and you press Allow or decline.
+3. Practise on a made-up patient before using it for a real one.
 
 ## Try it
 

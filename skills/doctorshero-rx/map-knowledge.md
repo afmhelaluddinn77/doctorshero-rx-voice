@@ -58,7 +58,7 @@ Top line: group › specialty › title, close (×), a **V9** badge, one-line bo
 | "Today's … new topics are used. A new topic you open now is taken from tomorrow's allowance…" | Warning only | Tell the doctor |
 | Page blank *to the assistant* only | Screen protection (top of this file) | Ask the doctor |
 
-The normal Mac download carries only the *list* of topics. The text of each is fetched from the internet the first time it is opened (not confirmed). About 300 opened topics are then kept on the Mac and open offline without using the allowance. So: first opening needs internet and a signed-in account (sign-in not confirmed).
+The Mac app itself carries only the *list* of topics. The text of each is fetched from the internet the first time it is opened (not confirmed). About 300 opened topics are then kept on the Mac and open offline without using the allowance. So: first opening needs internet and a signed-in account (sign-in not confirmed).
 
 ## Specialties and topics
 **2,550 topics in 28 groups** (Pediatrics has 2 sub-groups). Topics can be added or held back, so the screen may differ. About 27 titles appear twice, usually under two groups.

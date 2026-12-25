@@ -1,8 +1,8 @@
 # Settings in DoctorsHero Rx (Mac)
 
-How to read this: **Bold** = exact on-screen words. *Default* = what a new install shows. ⚠️ = risky or hard to undo: ask the doctor first. "(not confirmed)" = worked out, not seen on screen.
+How to read this: **Bold** = exact on-screen words. *Default* = what the app shows when it is new. ⚠️ = risky or hard to undo: ask the doctor first. "(not confirmed)" = worked out, not seen on screen.
 
-**For reference.** Change a setting only when the doctor names it. AI settings, keys, cloud transcription and downloads are the doctor's to change, never yours.
+**For reference.** Change a setting only when the doctor names it. AI settings, keys, cloud transcription and speech models are the doctor's to change, never yours.
 
 ## Ways in
 | Where | What opens |
@@ -66,7 +66,7 @@ Left list: **Screen & toolbar**, search **Find a section**, then sections under 
 | Plans, Operation Notes, Follow-up | layout only |
 | Examination | button **Examination settings** (A3) |
 
-**Moving sections:** press **Edit on screen**. Each section then shows small buttons `<` `^` `v` `>` (left column, up, down, right column). Press the top bar button again (hover: "Layout Edit Mode — click to save") → **Save changes** keeps the order; closing discards it. Outpatient and ward orders are kept separately (the window says **Outdoor** or **Indoor**).
+**Moving sections:** press **Edit on screen**. Each section then shows four small arrow buttons (left column, up, down, right column). Press the top bar button again (hover: "Layout Edit Mode — click to save") → **Save changes** keeps the order; closing discards it. Outpatient and ward orders are kept separately (the window says **Outdoor** or **Indoor**).
 
 ⚠️ **Reset section** / **Reset all sections**: asks first (**Reset** / **Keep editing**). "All" restores text, lists, spacing and visibility, not popup or print options. Still needs **Save changes**, so **Cancel** undoes it.
 
@@ -119,7 +119,7 @@ Open by **Print Configuration** (account menu) or Print Layout Configuration →
 | **Medicines** | **Default printed drug name** Brand name / Generic name (Brand). **Schedule direction** Across / Stacked (Across). **Show manufacturer company name** (off). **Align medicine schedule columns** (on). **Medicine schedule separators** None, Dot, Bullet, Dash, Line, Dashed line (Dashed line). **Medicine Column Layout**: drag to reorder Medicine, Dosage, Advice, Duration; drag edges to resize; saves at once; ⚠️ **Reset to defaults** (no question asked). |
 | **Sections & Fonts** | **Clinical list markers** None, Dot, Bullet, Circle, Dash, Number, Roman, Letter (Bullet). **Section Visibility** switches: Chief Complaint, History, Examination, Diagnosis, Investigation, Advice, Follow-up, Referral, Notes (shown on). **Borders & Lines**: Solid / Dashed / Dotted, thickness (0.5 pt), Black / Dark Gray / Light Gray / Blue, vertical divider, horizontal lines, outer border, section underlines (all off). **Font Family**: Noto Sans, Kalpurush (default), SolaimanLipi, Nikosh, Noto Serif Bengali. **Shaped Bangla (HarfBuzz)**. **Font sizes** left 9.0 pt, right 9.0 pt, range 6–14. |
 
-⚠️ **History and Notes trap.** Two places control what prints: the section's **Print** tab in the Prescription settings window, and **Section Visibility** here. The first wins once it has been saved. If it never was, History and Notes do *not* print on a new install even though this page shows them on, and saving this page once (for any reason) makes them start printing. To be sure, set it in the Prescription settings window and check the preview.
+⚠️ **History and Notes trap.** Two places control what prints: the section's **Print** tab in the Prescription settings window, and **Section Visibility** here. The first wins once it has been saved. If it never was, History and Notes do *not* print in a new copy of the app even though this page shows them on, and saving this page once (for any reason) makes them start printing. To be sure, set it in the Prescription settings window and check the preview.
 
 **Print Preview** (Settings → Prescription Settings → Print Preview): tabs **Fonts, Layout, Columns, Sections, Lines**, with a page marked **Live** (current prescription) or **Sample**. Extra options found only here: header font 8–20 (10), footer font 6–16 (8), section spacing 2–20 pt (6), line height 1–2× (1.25), spacing between medicines (4), schedule line gap (2), indent (16), column gap (8), **Patient info separator** (Line under patient row (default) / Box around patient row / Box around name only / No line or box), hide/show the Duration and Advice columns ("The dose always prints"). **Show Header** / **Show Footer** switch at once, without Apply. ⚠️ **Reset** (top right) puts every value back to factory, no question; not stored until **Apply & Save**, so press Back to escape.
 
@@ -159,7 +159,7 @@ Mostly for viewing (with "Used … times"). Templates: **Clone template** only; 
 | **Recordings Archive** | **Change location**, copy session ID, ⚠️ **Delete recording?** (permanent). **Retention** 7 days / 30 days / Keep forever (*Keep forever*): this choice does not seem to delete anything (not confirmed). |
 | **Scribe Sessions** | Review, export, ⚠️ delete past AI Scribe sessions |
 | **Saved AI Responses** | Read, copy, ⚠️ Delete, **Remove expired**, ⚠️ **Clear all**. Kept 30 days. |
-| **Data Recovery** | Read only. Says **All local data opened normally** or lists files that were refreshed. If data looks missing: do not reinstall. |
+| **Data Recovery** | Read only. Says **All local data opened normally** or lists files that were refreshed. If data looks missing: keep the app as it is and contact support. |
 
 ---
 ## (f) AI settings (names and choices only)
@@ -168,7 +168,7 @@ Mostly for viewing (with "Used … times"). Templates: **Clone template** only; 
 |---|---|
 | **Routing** (AI Providers & Routing) | **AI Mode**: **Managed Backend (recommended)** or **Cloud & BYOK (your own keys)**. **Pause AI** (master off switch). **Use my Gemini key when backend fails**. ⚠️ **Add key**, **Edit**, **Delete** (cannot be undone): the doctor types keys, never the assistant. **Managed Backend Status**. **Scribe live cloud proxy** switch. **Task Routing (advanced)**: a model per task, **Reset**. |
 | **Engine** | **Enable Web Search Augmentation**, ⚠️ search key (Save, Test, Clear), **Drug Interaction AI Cascade**, ⚠️ **Cloud transcription (patient consent required)** |
-| **Offline STT** | Speech models: MediBeng STT, Bengali Zipformer STT, Whisper Base STT. Download, **Use for STT**, **Verify**, ⚠️ Delete. Same page as the **Offline AI Models** card. |
+| **Offline STT** | Speech models: MediBeng STT, Bengali Zipformer STT, Whisper Base STT. Buttons to fetch, use, verify and ⚠️ delete each one: the doctor's to press. Same page as the **Offline AI Models** card. |
 | **Knowledge** | The doctor's own reference notes for the AI (not the Knowledge Hub book). **Add entry**, **Import file**, ⚠️ Delete |
 | **Usage** | Spend and calls this month; **Export CSV** copies to the clipboard |
 | **Saved** | Same as Saved AI Responses |
@@ -182,7 +182,7 @@ Mostly for viewing (with "Used … times"). Templates: **Clone template** only; 
 |---|---|
 | **Display & Zoom** | Slider or 75, 80, 85, 90, 95, 100% (*100%*); **Reset to 100%**. Cannot go above 100%. |
 | **Active Sessions** | Devices signed in; **Refresh**; ⚠️ **Revoke** one, ⚠️ **Logout Other Devices**, ⚠️ **Logout All Devices** (this one too). Each asks. |
-| **Investigation Reports** | Reading of uploaded reports: **Ask every time** (*default*), **Backend OCR** (needs internet), **Gemini (my API key)**, **Local AI**, **Local OCR** (offline), **Never run OCR**. **On-device report reader**: Download, **Offer this again**. OCR only pre-fills: the doctor confirms every value. |
+| **Investigation Reports** | Reading of uploaded reports: **Ask every time** (*default*), **Backend OCR** (needs internet), Gemini with the doctor's own key, **Local AI**, **Local OCR** (offline), **Never run OCR**. **On-device report reader**: the doctor can add it, or press **Offer this again**. OCR only pre-fills: the doctor confirms every value. |
 | **Drug Database** | Fetches missing drug facts from the web. **এখন চালান / Run Now**, last report, search a generic → **Update**, **View Drug Info** |
 | **Investigation Data Parity** | Technical check. **Compare pipelines** is read only; **Run backfill, then compare** writes: leave to the developer |
 | **Login Screen Image** | **Upload New Image**; ⚠️ **Reset to Default** (asks) |
@@ -196,4 +196,4 @@ Mostly for viewing (with "Used … times"). Templates: **Clone template** only; 
 4. **Leave** on **Unsaved changes**; **Discard draft** on **Restore prescription draft?** (choices: **Keep for later** / **Discard draft** / **Restore**). Safe choice: Keep for later. A kept draft can still be replaced by new work for the same patient.
 5. Any **Delete** (profile, recording, saved response, key, phrase, session, speech model).
 6. Any **Reset** (My Lists, sections, titles, columns, order sheet, hospital form, my default). Marked "no question asked" above where it acts at once.
-7. API keys, cloud transcription, and the three alert switches.
+7. AI keys, cloud transcription, and the three alert switches.
