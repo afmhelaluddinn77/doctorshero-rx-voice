@@ -9,7 +9,7 @@ The doctor speaks, you fill in DoctorsHero Rx on their Mac, and the doctor check
 
 Voice recognition often hears the app as "Dr. Zero" or "Doctor Zero".
 
-**Tell a new doctor this once, before the first prescription:** Claude sees the app through pictures of its window, so patient details on that window reach Claude. Claude can mishear or pick the wrong line. The doctor checks every prescription before it is saved, printed or signed, and follows their own clinic's privacy rules. Suggest practising on a made-up patient first.
+**Tell a new doctor this once, before the first prescription:** Claude sees the app through pictures of its window, so patient details on that window reach Claude. Claude can mishear or pick the wrong line. The doctor checks every prescription before it is saved, printed or signed, and follows their own clinic's privacy rules. Suggest practising on a made-up patient first. The app keeps every added patient in the patient list, so use an obvious name such as "Practice Patient".
 
 Pick the part you need:
 - First time, or something is switched off: Part 1.
@@ -76,21 +76,23 @@ Slow work comes from one letter per action and a picture after each click. Do th
 
 **B. Template, if one fits.** Click the template search box, read the list and click the name. It loads the whole prescription at once. Keep away from the bin icon beside each name. Then compare every line with what the doctor said for this patient.
 
-**C. Patient and allergy.** Click Add Patient, click the Name box, type the name, press Tab, type the age, click the sex, and take a look. If the app lists existing matches, ask which one is right unless the ID or phone settles it. The submit button moves down when matches appear. If the doctor named an allergy, record it: click the Other History line, open the Allergy tab, search and pick it, then close the panel.
+**C. Patient and allergy.** Click Add Patient, click the Name box, type the name, press Tab, type the age, click the sex, and take a look. If the app lists existing matches, ask which one is right unless the ID or phone settles it. The submit button moves down when matches appear. If the doctor named an allergy, record it: click the Other History line, open the Allergy tab, search and pick it, then close the panel. Adding a patient puts them in the doctor's patient list at once, even if the prescription is never saved. After a practice, tell the doctor the made-up patient is there. Don't delete it unless they ask.
 
 **D. Medicines, in two batches.**
 - *Look-up batch:* open the medicine panel and click its search box. For each medicine: select all, type name and strength, wait 1 second, zoom on the results.
-- Read the results and note where each exact medicine, strength and form sits.
+- Read the results and note where each exact medicine and strength sits. Two results can have the same name in different forms, such as a tablet and a suppository, and the list may not show the form. Use the form filter (Tab., Cap., Syp.) when the name appears twice.
+- After each pick, check the form label on the card (Tab., Cap., Supp.). If it is wrong, remove that card with its X and pick the other one.
 - *Fill batch:* for each medicine: select all, type the same words, wait 1 second, click the noted result, wait 1 second, then change the dose, duration and food timing if they differ.
 - The newest medicine always opens at the top of the right side, so its dose boxes stay in the same place each time. After a pick the search text is already selected, so you can type the next name.
 - Don't press Return in the search box. It adds nothing and takes the cursor out.
-- The app fills in the dose, duration and food timing used last time. These are old habits, not today's order. Compare each one with what was said.
-- For a dose four times a day, first add a dose time with "+ সময়", then fill the boxes. Tab moves to the next box. Numbers typed in English appear in Bengali.
+- The app fills in the dose, duration and food timing used last time. These are old habits, not today's order. Compare each one with what was said. It can also add instruction lines, such as "take if fever", in the Instructions tab. Remove any the doctor didn't say with the small x.
+- "After food" isn't in the food timing list. Set that list to "not specified" and use the ready line in the Instructions tab.
+- For a dose four times a day, first add a dose time with "+ সময়", then fill the boxes. Tab moves to the next box. On a Bengali page type Bengali digits (০১২৩৪৫৬৭৮৯), because an English digit can stay English on the prescription. To replace a digit, triple-click the box in the open card and type. To open a closed card, click its down arrow.
 - For a dose that changes over time (a steroid taper, a weekly increase), use the Complex schedule tab. "+ Add phase" copies the last phase, so change only what differs, and read the print preview shown there.
 - To swap to another company's brand of the same medicine, use the Similar tab. One click replaces the brand and keeps the dose.
 - For quick corrections, "Advanced" on a card turns that one card into a short row with dose, unit, duration and remarks. "Schedule" in the same place turns it back.
 - For words such as "with plenty of water", use the Instructions tab. It has ready lines and a box for your own, and searches in English or Bengali.
-- For a duration, type the number, click the unit if it is wrong, then click "প্রয়োগ" (Apply).
+- For a duration, use a ready button if there is one (3, 5 or 7 days, 1 month, continue). Otherwise type the number, click the unit if it is wrong, then click "প্রয়োগ" (Apply).
 
 **E. Diagnosis, complaints, tests.** Click the blank line under the heading. In the complaint and test panels the cursor is already in the search box, so type at once. In the diagnosis panel, click the search box if the cursor isn't there. Pick the exact entry, then close the panel.
 
@@ -98,10 +100,10 @@ Slow work comes from one letter per action and a picture after each click. Do th
 
 **G. Other sections, only when asked.** Important Negative History has ready lines such as "No fever". On Examinations takes pulse, blood pressure, height and weight. Surgical Plan, Operation Notes and Treatment Plan have ready packs plus a line for your own words. Referral to another doctor is a tab in the Follow-up panel.
 
-**H. Follow-up.** The default line has a blank date. Click it, choose the number and unit or a quick button (7 days, 14 days, 1 month, 3 months), or tell the doctor it is blank.
+**H. Follow-up.** The default line has a blank date. Click it, choose the number and unit or a quick button (7 days, 14 days, 1 month, 3 months), or tell the doctor it is blank. The panel can take a few seconds to open, so wait before clicking again.
 
 ### Check before saving
-Look once at the whole page, scrolling if needed, and compare every line with the doctor's words: patient, each name, strength, form, dose at each time, food timing, duration, diagnosis, advice, follow-up. For a high-risk medicine or patient, open that medicine's Drug Info tab, which has label dosing and flags for pregnancy, breastfeeding and kidney disease. Then open the Interaction Matrix (medical bag, bottom of the right buttons) and the Alerts row. An empty matrix is not proof of safety, and an alert can be wrong, so report what it shows and leave the judgement to the doctor.
+Look once at the whole page, scrolling if needed, and compare every line with the doctor's words: patient, each name, strength, form, dose at each time, food timing, duration, diagnosis, advice, follow-up. For a high-risk medicine or patient, open that medicine's Drug Info tab, which has label dosing and flags for pregnancy, breastfeeding and kidney disease. Then open the Interaction Matrix (medical bag, bottom of the right buttons) and click each item in the Alerts row that concerns a medicine, such as Dose Range, to read it. An empty matrix is not proof of safety, and an alert can be wrong, so report what it shows and leave the judgement to the doctor.
 
 Read the prescription back in short lines, warnings first. Example:
 
@@ -165,9 +167,9 @@ The account menu holds Zoom, Online Mode, Print Configuration, Settings and Logo
 
 **Indoor** is the ward page: ward, bed, admission and discharge dates, daily notes, drug orders and discharge treatment. Its last buttons are Print Order and Print Discharge. Outpatient prescriptions belong on OPD, so check which one is on.
 
-Once a patient is added, an Alerts row appears and moves Medicines down by about 37. Each added line moves what is below it, so take a fresh look before clicking lower items.
+Once a patient is added, an Alerts row appears and moves Medicines down by about 37. Each added line moves what is below it, so take a fresh look before clicking lower items. The medicine panel also sits about 44 lower once a patient is added: search at about y 240, close at about y 244, and the dose boxes, tabs, duration and food list move down by the same amount. A click outside the panel closes it, so look once after opening it.
 
-### Medicine panel
+### Medicine panel, with no patient added yet
 | Item | x, y |
 |---|---|
 | Search | 703, 196 |
