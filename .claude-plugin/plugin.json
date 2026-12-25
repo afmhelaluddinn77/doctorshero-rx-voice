@@ -1,7 +1,7 @@
 {
   "name": "doctorshero-rx",
   "displayName": "DoctorsHero Rx",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Lets a doctor speak a prescription while Claude fills it in the DoctorsHero Rx Mac app. The doctor checks, prints and signs.",
   "author": { "name": "DoctorsHero.com" },
   "icon": "./.claude-plugin/icon.png",
