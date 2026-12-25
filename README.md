@@ -48,7 +48,7 @@ The plugin is written instructions only. It contains no program, server, trackin
 
 ## Support
 
-SUPPORT_CONTACT
+For help or to report a problem, email modernmediks@gmail.com. Please leave patient details out of your message.
 
 ## Licence
 
